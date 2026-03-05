@@ -19,14 +19,15 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 // Configuration Firebase (projet RécolteCheck)
+// Les clés sont stockées dans .env (préfixe EXPO_PUBLIC_)
 const firebaseConfig = {
-  apiKey: "AIzaSyCQeE8DlmmvdDwIdNoNhztMLeX__2hUMgY",
-  authDomain: "recoltecheck-d9218.firebaseapp.com",
-  projectId: "recoltecheck-d9218",
-  storageBucket: "recoltecheck-d9218.firebasestorage.app",
-  messagingSenderId: "385240627872",
-  appId: "1:385240627872:web:edbaba4ac861058ea9a7c5",
-  measurementId: "G-2SK6HFQXMD",
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+  measurementId: process.env.EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID,
 };
 
 // Initialisation de l'application Firebase
